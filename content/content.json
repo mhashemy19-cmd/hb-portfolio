@@ -2,7 +2,7 @@
  "version": 1,
  "site": {
   "brand": "HB Studio",
-  "studio": "HB Studio",
+  "studio": "HB",
   "title": {
    "en": "HB Studio — Film, content and motion",
    "fa": "اچ‌بی استودیو — فیلم، محتوا و موشن"
@@ -15,31 +15,31 @@
  "ui": {
   "nav.home": {
    "en": "Home",
-   "fa": "خانه"
+   "fa": "صفحه اصلی"
   },
   "nav.work": {
    "en": "Work",
    "fa": "نمونه‌کارها"
   },
   "nav.studio": {
-   "en": "Walk the studio",
-   "fa": "قدم‌زدن در استودیو"
+   "en": "Virtual Studio",
+   "fa": "استودیو مجازی"
   },
   "nav.tools": {
    "en": "Tools",
    "fa": "ابزارها"
   },
   "nav.about": {
-   "en": "About",
-   "fa": "درباره"
+   "en": "About Us",
+   "fa": "درباره ما"
   },
   "nav.services": {
    "en": "Services",
    "fa": "خدمات"
   },
   "nav.contact": {
-   "en": "Contact",
-   "fa": "تماس"
+   "en": "Contact Us",
+   "fa": "تماس باما"
   },
   "cta.quote": {
    "en": "Get a quote",
@@ -683,7 +683,7 @@
   }
  },
  "contact": {
-  "email": "Mhashemy54@yahoo.com",
+  "email": "Mhashemy19@gmail.com",
   "phone": "09211359942",
   "phoneIntl": "+989211359942",
   "whatsapp": "https://wa.me/989211359942",
@@ -691,24 +691,24 @@
   "instagram": "https://instagram.com/hashemibros",
   "instagramHandle": "@hashemibros",
   "location": {
-   "en": "Based in Mashhad, Iran — working worldwide",
-   "fa": "مستقر در مشهد، ایران — فعال در سراسر جهان"
+   "en": "Mashhad",
+   "fa": "مشهد"
   },
   "telegramUser": "https://t.me/hashemibros"
  },
  "home": {
   "hero": {
    "kicker": {
-    "en": "Film · Content · Motion",
-    "fa": "فیلم · محتوا · موشن"
+    "en": "Picture · Content · Motion",
+    "fa": "تصویر· محتوا · موشن"
    },
    "title": {
     "en": "Films that make gold look like gold.",
-    "fa": "فیلم‌هایی که طلا را طلا نشان می‌دهند."
+    "fa": "فکرت رو به تصویر در بیار"
    },
    "sub": {
-    "en": "HB Studio makes films and content for brands: idea, shooting, editing and publishing, with twelve years of experience.",
-    "fa": "اچ‌بی استودیو برای برندها فیلم و محتوا می‌سازد؛ از ایده و تصویربرداری تا تدوین و انتشار، با دوازده سال تجربه."
+    "en": "We make films and content for brands: idea, shooting, editing and publishing, with twelve years of experience.",
+    "fa": "ما برای برندها فیلم و محتوا می‌سازیم؛ از ایده و تصویربرداری تا تدوین و انتشار، با دوازده سال تجربه."
    },
    "image": "assets/img/camera.jpg",
    "cta1": {
@@ -729,17 +729,10 @@
     }
    },
    {
-    "value": "7",
+    "value": "5",
     "label": {
      "en": "People in the studio",
      "fa": "نفر در استودیو"
-    }
-   },
-   {
-    "value": "8",
-    "label": {
-     "en": "Specialities",
-     "fa": "تخصص"
     }
    }
   ],
@@ -2216,8 +2209,8 @@
   },
   "image": "assets/img/camera.jpg",
   "imageAlt": {
-   "en": "HB Studio cinema camera",
-   "fa": "دوربین سینمایی اچ‌بی استودیو"
+   "en": "Cinema Camera",
+   "fa": "دوربین سینمایی"
   }
  },
  "services": {
