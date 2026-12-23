@@ -128,16 +128,24 @@
     $$('[data-fa-digits]', root).forEach(function (el) { el.textContent = numFmt(el.getAttribute('data-fa-digits')); });
   }
   HB.bind = bind;
+  /* the site's one arch (panj-o-haft), same curve as the 3D studio */
+  var ARC = 'M199 299L199.0 95.0L198.8 90.7L198.4 86.4L197.6 82.1L196.5 78.0L195.1 73.9L193.4 69.9L191.5 66.1L189.2 62.4L186.7 58.8L184.0 55.5L181.0 52.4L177.8 49.5L171.9 44.7L165.9 40.0L159.8 35.5L153.5 31.2L147.2 27.0L140.7 23.0L134.1 19.1L127.5 15.4L120.7 11.9L113.9 8.6L107.0 5.4L100.0 2.4L93.0 5.4L86.1 8.6L79.3 11.9L72.5 15.4L65.9 19.1L59.3 23.0L52.8 27.0L46.5 31.2L40.2 35.5L34.1 40.0L28.1 44.7L22.2 49.5L19.0 52.4L16.0 55.5L13.3 58.8L10.8 62.4L8.5 66.1L6.6 69.9L4.9 73.9L3.5 78.0L2.4 82.1L1.6 86.4L1.2 90.7L1.0 95.0L1 299Z';
+  function renderArcade() {
+    var sv = $('#teaser'); if (!sv || !HB.content) return;
+    sv.setAttribute('role', 'list');
+    sv.innerHTML = HB.content.home.services.items.map(function (it, i) { return '<div class="arc rv" role="listitem"><svg viewBox="0 0 200 300" preserveAspectRatio="none" aria-hidden="true"><path d="' + ARC + '"/></svg><b>' + numFmt('0' + (i + 1)) + '</b><h3>' + esc(L(it.title)) + '</h3><p>' + esc(L(it.text)) + '</p></div>'; }).join('');
+  }
   function applyMeta() {
     var c = HB.content; if (!c) return;
     var titleEl = $('meta[name="hb-title"]');
     var pageTitle = titleEl ? titleEl.content : '';
     var site = L(c.site.title);
     if (PAGE === 'project' || PAGE === 'product') return;
-    document.title = pageTitle ? pageTitle.replace('{lang}', '') + ' — ' + c.site.brand : site;
+    // home uses the full site title; "brand — brand" otherwise
+    document.title = (pageTitle && PAGE !== 'home') ? pageTitle.replace('{lang}', '') + ' — ' + c.site.brand : site;
     if (HB.lang === 'fa') {
       var pk = { home: 'nav.home', work: 'nav.work', studio: 'nav.studio', tools: 'nav.tools', about: 'nav.about', contact: 'nav.contact', services: 'nav.services' }[PAGE];
-      document.title = (pk && PAGE !== 'home') ? UI(pk) + ' — ' + L({ en: 'Mohammad Hashemi', fa: 'محمد هاشمی' }) : site;
+      document.title = (pk && PAGE !== 'home') ? UI(pk) + ' — ' + L({ en: 'HB Studio', fa: 'اچ‌بی استودیو' }) : site;
     }
     var md = $('meta[name="description"]'); if (md) md.content = PAGE === 'home' ? L(c.site.description) : md.content;
   }
@@ -154,7 +162,7 @@
     var h = $('#site-header');
     if (h) {
       h.innerHTML = '<a class="skip" href="#main">' + esc(UI('skip')) + '</a>' +
-        '<header class="hdr"><div class="wrap"><a class="logo" href="' + page('index.html') + '" aria-label="Mohammad Hashemi — HB Studio"><i>HB</i><span>' + esc(L({ en: 'Mohammad Hashemi', fa: 'محمد هاشمی' })) + '</span></a>' +
+        '<header class="hdr"><div class="wrap"><a class="logo" href="' + page('index.html') + '" aria-label="HB Studio"><i>HB</i><span>' + esc(L({ en: 'HB Studio', fa: 'اچ‌بی استودیو' })) + '</span></a>' +
         '<nav class="nav" aria-label="Main">' + navLinks() + '</nav>' +
         '<div class="hdr-actions">' + langSwitch() + '<button type="button" class="btn sm" data-open-panel>' + esc(UI('cta.quote')) + '</button>' +
         '<button type="button" class="burger" aria-expanded="false" aria-controls="mmenu" aria-label="' + esc(UI('label.menu')) + '"><span></span></button></div></div></header>' +
@@ -163,10 +171,10 @@
     var f = $('#site-footer');
     if (f) {
       var c = contact();
-      f.innerHTML = '<footer class="ftr"><div class="wrap"><div class="ftr-grid"><div><a class="logo" href="' + page('index.html') + '"><i>HB</i><span>' + esc(L({ en: 'Mohammad Hashemi', fa: 'محمد هاشمی' })) + '</span></a><p>' + esc(UI('footer.line')) + '</p></div>' +
+      f.innerHTML = '<footer class="ftr"><div class="wrap"><div class="ftr-grid"><div><a class="logo" href="' + page('index.html') + '"><i>HB</i><span>' + esc(L({ en: 'HB Studio', fa: 'اچ‌بی استودیو' })) + '</span></a><p>' + esc(UI('footer.line')) + '</p></div>' +
         '<div><h4>' + esc(UI('footer.nav')) + '</h4><ul>' + NAV.map(function (n) { return '<li><a href="' + page(n[1]) + '">' + esc(UI(n[2])) + '</a></li>'; }).join('') + '</ul></div>' +
         '<div><h4>' + esc(UI('footer.reach')) + '</h4><ul><li><a href="mailto:' + esc(c.email) + '">' + esc(c.email) + '</a></li><li><a href="tel:' + esc(c.phoneIntl) + '"><span class="num">' + esc(c.phone) + '</span></a></li><li><a href="' + esc(c.whatsapp) + '" target="_blank" rel="noopener">' + esc(UI('label.whatsapp')) + '</a></li><li><a href="' + esc(c.telegram) + '" target="_blank" rel="noopener">' + esc(UI('label.telegram')) + '</a></li><li><a href="' + esc(c.instagram) + '" target="_blank" rel="noopener"><span class="num">' + esc(c.instagramHandle) + '</span></a></li></ul></div></div>' +
-        '<div class="ftr-base"><span>© ' + numFmt(new Date().getFullYear()) + ' Mohammad Hashemi · HB Studio. ' + esc(UI('footer.rights')) + '</span><span>' + esc(L(c.location)) + '</span></div></div></footer>';
+        '<div class="ftr-base"><span>© ' + numFmt(new Date().getFullYear()) + ' HB Studio. ' + esc(UI('footer.rights')) + '</span><span>' + esc(L(c.location)) + '</span></div></div></footer>';
     }
     if (!$('.fab')) {
       var fab = document.createElement('button'); fab.type = 'button'; fab.className = 'fab'; fab.setAttribute('data-open-panel', ''); fab.innerHTML = IC.chat;
@@ -428,7 +436,10 @@
         $('#store-cta', sh).innerHTML = (bd ? '<button type="button" class="btn" data-buy="bundle">' + esc(UI('store.buyBundle')) + ' ' + IC.arr + '</button>' : '') + '<a class="btn ghost" href="' + page('tools.html') + '">' + esc(UI('store.homeCta')) + '</a>' + (bd ? '<span class="save-pill">' + esc(UI('store.save')) + ' ' + esc(HB.lang === 'fa' ? ST.tomanFull(bd.saveTn) : ST.usd(bd.saveUsd)) + '</span>' : '');
       }
     }
-    var sv = $('#teaser'); if (sv) sv.innerHTML = h.services.items.map(function (it, i) { return '<div class="tile rv"><div class="n">' + numFmt('0' + (i + 1)) + '</div><h3>' + esc(L(it.title)) + '</h3><p>' + esc(L(it.text)) + '</p></div>'; }).join('');
+    renderArcade();
+    var fl = $('#fields'); if (fl) fl.innerHTML = h.services.items.map(function (it) { return '<li>' + esc(L(it.title)) + '</li>'; }).join('');
+    var pg = $('#plugs'); if (pg) pg.innerHTML = ST.products().map(function (t) { var r = regionRows(t)[0]; return '<a href="' + esc(ST.url(t.id)) + '">' + esc(L(t.name)) + '<span>' + r.now + '</span></a>'; }).join('');
+    var bb = $('#bs-play'); if (bb) { bb.hidden = !h.reel.video; bb.onclick = function () { HB.openLightbox([{ video: h.reel.video, poster: h.reel.poster, title: L(h.reel.title) }]); }; }
   };
   R.work = function () {
     var c = HB.content, cats = c.work.categories, present = {};
@@ -439,7 +450,7 @@
       cats.filter(function (x) { return present[x.id]; }).map(function (x) { return '<button type="button" class="chip" data-f="' + esc(x.id) + '" aria-pressed="' + (cur === x.id) + '">' + esc(L(x.label)) + '</button>'; }).join('');
     function paint() {
       var list = projects().filter(function (p) { return cur === 'all' || p.category === cur; });
-      g.innerHTML = list.length ? list.map(HB.cardHTML).join('') : '<p class="empty">—</p>'; reveal(g);
+      g.innerHTML = list.length ? list.map(HB.cardHTML).join('') : '<p class="empty">—</p>'; reveal(g); document.dispatchEvent(new CustomEvent('hb:filter', { detail: cur }));
       $$('.chip', f).forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-f') === cur)); });
     }
     f.onclick = function (e) { var b = e.target.closest('.chip'); if (!b) return; cur = HB.workFilter = b.getAttribute('data-f'); paint(); };
@@ -449,7 +460,7 @@
     var id = new URLSearchParams(location.search).get('id'), p = projects().filter(function (x) { return x.id === id; })[0] || (id ? null : projects()[0]);
     var host = $('#project'); if (!host) return;
     if (!p) { host.innerHTML = '<div class="wrap page-head"><h1 class="display">' + esc(UI('notfound')) + '</h1><p class="lead"><a class="btn ghost" href="' + page('work.html') + '">' + esc(UI('cta.all')) + '</a></p></div>'; document.title = UI('notfound'); return; }
-    document.title = L(p.title) + ' — ' + HB.content.site.brand;
+    document.title = L(p.title) + ' — ' + L({ en: 'HB Studio', fa: 'اچ‌بی استودیو' });
     var md = $('meta[name="description"]'); if (md) md.content = L(p.summary);
     var imgs = (p.images || []).slice(), items = imgs.map(function (s) { return { src: s, title: L(p.title), caption: L(p.client) }; });
     var idx = projects().indexOf(p), nx = projects()[(idx + 1) % projects().length];
@@ -474,6 +485,7 @@
     var sh = $('#how'); if (sh) sh.innerHTML = '<div class="sec-head rv"><span class="eyebrow">' + esc(UI('nav.tools')) + '</span><h2 class="display">' + esc(UI('store.stepsTitle')) + '</h2><p class="lead">' + esc(UI('store.stepsSub')) + '</p></div>' + stepsHTML() + '<p class="note" style="margin-top:18px">' + esc(UI('store.payNote')) + '</p>';
   };
   R.services = function () {
+    renderArcade();
     var host = $('#tiers'), s = HB.content.services; if (!host) return;
     var sel = new URLSearchParams(location.search).get('tier') || quoteState.tier || (location.hash.indexOf('tier-') > -1 ? location.hash.split('tier-')[1] : '');
     host.innerHTML = s.tiers.map(function (t) {

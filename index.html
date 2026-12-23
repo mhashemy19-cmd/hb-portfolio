@@ -3,49 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Mohammad Hashemi — Film, jewelry and motion</title>
-<meta name="description" content="Mohammad Hashemi and HB Studio: commercial films, gold and jewelry, real estate, podcasts, motion graphics and AI films. Based in Mashhad, working worldwide.">
-<meta name="hb-title" content="Mohammad Hashemi">
-<meta name="theme-color" content="#060607">
+<title>HB Studio — Film, content and motion</title>
+<meta name="description" content="HB Studio: commercial films, gold and jewelry, real estate, podcasts, motion graphics and AI films. Based in Mashhad, working worldwide.">
+<meta name="hb-title" content="HB Studio">
+<meta name="theme-color" content="#080e1a">
 <link rel="canonical" href="https://mhashemy19-cmd.github.io/hb-portfolio/">
-<meta property="og:type" content="website"><meta property="og:title" content="Mohammad Hashemi — Film, jewelry and motion"><meta property="og:description" content="Mohammad Hashemi and HB Studio: commercial films, gold and jewelry, real estate, podcasts, motion graphics and AI films. Based in Mashhad, working worldwide."><meta property="og:image" content="https://mhashemy19-cmd.github.io/hb-portfolio/content/media/portrait-1.jpg"><meta property="og:url" content="https://mhashemy19-cmd.github.io/hb-portfolio/">
+<meta property="og:type" content="website"><meta property="og:title" content="HB Studio — Film, content and motion"><meta property="og:description" content="HB Studio: commercial films, gold and jewelry, real estate, podcasts, motion graphics and AI films. Based in Mashhad, working worldwide."><meta property="og:image" content="https://mhashemy19-cmd.github.io/hb-portfolio/assets/img/camera.jpg"><meta property="og:url" content="https://mhashemy19-cmd.github.io/hb-portfolio/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Lalezar&family=Syne:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body data-page="home">
 <div id="site-header"></div>
 <main id="main">
-<section class="hero" data-intro>
- <div class="wrap hero-grid">
-  <div class="hero-copy">
-   <span class="eyebrow" data-t="home.hero.kicker">Film · Jewelry · Motion</span>
+<section class="film" id="film">
+ <div class="film-stage" aria-hidden="true"><img src="assets/img/camera.jpg" alt=""><canvas id="film-canvas"></canvas></div>
+ <div class="film-copy">
+  <section class="shot" data-shot="0"><div>
+   <span class="eyebrow" data-t="home.hero.kicker">Film · Content · Motion</span>
    <h1 class="display" data-t="home.hero.title">Films that make gold look like gold.</h1>
-   <p class="lead" data-t="home.hero.sub">I am Mohammad Hashemi. For twelve years I have made commercial films, product and jewelry content, real estate tours, podcasts and motion for brands. HB Studio is the seven-person team behind it.</p>
+   <p class="lead" data-t="home.hero.sub">HB Studio makes films and content for brands: idea, shooting, editing and publishing, with twelve years of experience.</p>
    <div class="row"><a class="btn" href="work.html"><span data-t="home.hero.cta1">See the work</span> <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a><a class="btn ghost" href="studio.html" data-t="home.hero.cta2">Walk the studio</a></div>
-   <div class="hero-stats" id="hero-stats"><div class="stat"><b>12</b><span>Years in production</span></div><div class="stat"><b>7</b><span>People in the studio</span></div><div class="stat"><b>6</b><span>Specialities</span></div></div>
-  </div>
-  <div class="stage" id="stage3d" role="img" aria-label="Cinema camera on a studio floor"><div class="fallback"><img data-img="home.hero.image" src="content/media/portrait-1.jpg" alt="Portrait of Mohammad Hashemi"></div><div class="stage-cap" aria-hidden="true"><span>HB Studio</span><span>Mashhad</span></div></div>
+  </div></section>
+  <section class="shot" data-shot="1"><div>
+   <h2 class="display" data-t="home.services.title">What we make</h2>
+   <ul class="fields" id="fields"></ul>
+   <a class="btn ghost" href="services.html" data-ui="cta.services">All services</a>
+  </div></section>
+  <section class="shot" data-shot="2"><div>
+   <h2 class="display" data-t="home.inside.title">Inside the lens</h2>
+   <p class="lead" data-t="home.inside.sub">Keep scrolling to travel through the work. Select any piece to open it.</p>
+   <a class="btn ghost" href="work.html" data-ui="cta.all">All projects</a>
+  </div></section>
+  <section class="shot" data-shot="3"><div>
+   <h2 class="display" data-t="home.reel.title">Behind the scenes</h2>
+   <p class="lead" data-t="home.reel.sub">Light, set and camera, before the final frame exists.</p>
+   <button type="button" class="btn" id="bs-play" data-ui="cta.play" hidden>Play</button>
+  </div></section>
+  <section class="shot" data-shot="4"><div>
+   <h2 class="display" data-t="home.store.title">Tools I built for my own edits</h2>
+   <div class="plugs" id="plugs"></div>
+   <a class="btn" href="tools.html" data-ui="store.homeCta">Visit the store</a>
+  </div></section>
+  <section class="shot" data-shot="5"><div>
+   <h2 class="display" data-t="home.studio.title">Walk through the studio</h2>
+   <p class="lead" data-t="home.studio.sub">A Persian courtyard at dusk, with one chamber for every project.</p>
+   <a class="btn" href="studio.html"><span data-ui="cta.studio">Walk the studio</span> <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+  </div></section>
+  <section class="shot" data-shot="6"><div>
+   <h2 class="display" data-t="home.cta.title">Ready to record?</h2>
+   <p class="lead" data-t="home.cta.sub">Tell me about it. I reply on WhatsApp and Telegram, usually within the day.</p>
+   <div class="row"><button type="button" class="btn" data-open-panel data-ui="cta.talk">Start a project</button><a class="btn ghost" href="contact.html#quote" data-ui="cta.quote">Get a quote</a></div>
+  </div></section>
  </div>
+ <div class="tip" id="tip" aria-hidden="true"></div>
 </section>
-<section class="section tight"><div class="wrap"><div class="sec-head rv"><span class="eyebrow" data-ui="nav.work">Work</span><h2 class="display" data-t="home.reel.title">Showreel</h2></div>
- <div class="reel" id="reel"><img src="content/media/onset.jpg" alt="" loading="lazy"><div class="reel-meta"><p>Twelve years in ninety seconds. The reel is loading soon: add reel.mp4 and a poster from the admin panel.</p><span class="badge soon"><i></i>Coming soon</span></div></div></div></section>
-<section class="section"><div class="wrap"><div class="sec-head rv"><span class="eyebrow">01</span><h2 class="display" data-t="home.featured.title">Featured projects</h2><p class="lead" data-t="home.featured.sub">A few rooms from the studio.</p></div>
- <div class="grid" id="featured"><a class="card" href="project.html?id=hashemibros-series" data-cat="motion"><div class="thumb"><img src="content/media/series-01.jpg" alt="The Brief Template Series" loading="lazy"></div><div class="info"><div class="meta"><span>Motion</span><span>2026</span></div><h3>The Brief Template Series</h3><p>A ten-slide carousel that teaches clients how to brief a film shoot.</p><span class="more">View project</span></div></a><a class="card" href="project.html?id=on-set" data-cat="commercial"><div class="thumb"><img src="content/media/onset.jpg" alt="On Set, Behind the Camera" loading="lazy"></div><div class="info"><div class="meta"><span>Commercial</span><span>2026</span></div><h3>On Set, Behind the Camera</h3><p>A frame from a shoot day: mirrorless on a fluid head, monitor beside it.</p><span class="more">View project</span></div></a><a class="card" href="project.html?id=zargar" data-cat="commercial"><div class="thumb"><div class="ph" aria-hidden="true"><b>Z</b><small>Preview</small></div></div><div class="info"><div class="meta"><span>Commercial</span><span>2026</span></div><h3>Zargar: Education and Motion</h3><p>Educational films, motion storyboards and Instagram content for gold accounting software.</p><span class="more">View project</span></div></a></div>
- <div class="row" style="margin-top:36px"><a class="btn ghost" href="work.html" data-ui="cta.all">All projects</a><a class="btn ghost" href="studio.html" data-ui="cta.studio">Walk the studio</a></div></div></section>
-<section class="section tight"><div class="wrap"><div class="sec-head rv"><span class="eyebrow">02</span><h2 class="display" data-t="home.services.title">What we make</h2><p class="lead" data-t="home.services.sub">One team for the whole chain, from idea to publish.</p></div>
- <div class="trio" id="teaser"><div class="tile"><div class="n">01</div><h3>Commercial film</h3><p>Brand and product films, shot and lit with intent.</p></div><div class="tile"><div class="n">02</div><h3>Gold and jewelry</h3><p>Macro, reflections and metal that holds up under any grade.</p></div><div class="tile"><div class="n">03</div><h3>Motion and AI films</h3><p>After Effects craft and generative film, directed with discipline.</p></div></div><div class="row" style="margin-top:32px"><a class="btn ghost" href="services.html" data-ui="cta.services">All services</a></div></div></section>
-<section class="section tight" id="store-home"><div class="wrap"><div class="sec-head rv"><span class="eyebrow" data-ui="nav.tools">Tools</span><h2 class="display" id="store-title">Tools I built for my own edits</h2><p class="lead" id="store-sub">Premiere and After Effects panels, now available. Lifetime license, launch prices.</p></div>
- <div class="trio" id="store-grid"><a class="tile sc-tile" href="product.html?id=subtitle-tool"><h3>Auto-Subtitle and Animated Text Panel</h3><p>Captions in Persian, English and Arabic in one click.</p></a><a class="tile sc-tile" href="product.html?id=voice-panel"><h3>Voice Enhancement and Separation Panel</h3><p>Studio-quality voice from the clip you already selected.</p></a><a class="tile sc-tile" href="product.html?id=sound-panel"><h3>Sound and Music Panel</h3><p>Your music and sound effects, sorted automatically.</p></a></div>
- <div class="row" id="store-cta" style="margin-top:32px"><a class="btn ghost" href="tools.html">Visit the store</a></div></div></section>
-<section class="section"><div class="wrap"><div class="cta-band rv"><h2 class="display" data-t="home.cta.title">Have a brand that deserves better light?</h2><p class="lead" data-t="home.cta.sub">Tell me about it. I reply on WhatsApp and Telegram, usually within the day.</p><div class="row" style="justify-content:center"><button type="button" class="btn" data-open-panel data-ui="cta.talk">Start a project</button><a class="btn ghost" href="contact.html#quote" data-ui="cta.quote">Get a quote</a></div></div></div></section>
 </main>
 <div id="site-footer"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="assets/js/site.js"></script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
-<script src="assets/js/home3d.js"></script>
+<script type="module" src="assets/js/scene/film.js"></script>
 </body>
 </html>

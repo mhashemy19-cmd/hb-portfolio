@@ -5,10 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <title>Admin — HB Studio</title>
-<meta name="theme-color" content="#060607">
+<meta name="theme-color" content="#070d18">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Lalezar&family=Syne:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="../assets/css/site.css">
 <style>
  main{padding-top:0}
@@ -19,11 +17,11 @@
  .adm-state.dirty{color:var(--key-2)}
  .login{min-height:100svh;display:grid;place-items:center;padding:32px var(--gutter)}
  .login-card{width:min(560px,100%);display:grid;gap:18px}
- .box{padding:clamp(20px,3vw,32px);border:1px solid var(--line-soft);border-radius:18px;background:linear-gradient(180deg,rgba(255,236,206,.03),transparent 50%),var(--bg-2)}
+ .box{padding:clamp(20px,3vw,32px);border:1px solid var(--line-soft);border-radius:18px;background:linear-gradient(180deg,rgba(170,196,228,.03),transparent 50%),var(--bg-2)}
  .msg{padding:12px 16px;border-radius:var(--r-sm);font-size:.92rem;border:1px solid var(--line)}
  .msg.err{border-color:var(--bad);color:#ffd2ca;background:rgba(255,140,122,.08)}
  .msg.ok{border-color:var(--ok);color:#d6f5dc;background:rgba(143,209,158,.08)}
- .msg.warn{border-color:var(--key);background:rgba(233,166,83,.08)}
+ .msg.warn{border-color:var(--key);background:rgba(156,192,234,.08)}
  details.help{border:1px solid var(--line-soft);border-radius:var(--r-sm);padding:12px 16px;background:var(--bg)}
  details.help summary{cursor:pointer;font:700 .8rem var(--f-ui);letter-spacing:.06em;color:var(--key-2)}
  details.help ol,details.help ul{margin:12px 0 4px;padding-inline-start:20px;display:grid;gap:6px;color:var(--ink-2);font-size:.92rem}
@@ -40,17 +38,17 @@
  .tabs button[aria-selected="true"]{background:var(--bg-2);border-color:var(--key);color:var(--key-2)}
  .pane h2{font-family:var(--f-display);font-weight:400;font-size:2rem;margin-bottom:6px}
  .pane>p.hint{color:var(--mute);margin-bottom:20px}
- fieldset.grp{border:1px solid var(--line-soft);border-radius:14px;padding:16px;margin:0 0 16px;min-width:0;display:grid;gap:14px;background:rgba(255,236,206,.015)}
+ fieldset.grp{border:1px solid var(--line-soft);border-radius:14px;padding:16px;margin:0 0 16px;min-width:0;display:grid;gap:14px;background:rgba(170,196,228,.015)}
  fieldset.grp>legend{padding:0 8px;font:700 .72rem var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--key)}
  .f{display:grid;gap:6px;min-width:0}
  .f>label,.f>.lab{font:700 .68rem var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
- .f input[type=text],.f input[type=number],.f input:not([type]),.f select,.f textarea{width:100%;min-height:44px;padding:10px 14px;border-radius:var(--r-sm);background:var(--bg);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:.95rem}
+ .f input[type=text],.f input[type=password],.f input[type=number],.f input:not([type]),.f select,.f textarea{width:100%;min-height:44px;padding:10px 14px;border-radius:var(--r-sm);background:var(--bg);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:.95rem}
  .f textarea{min-height:96px;resize:vertical}
- .f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--key);box-shadow:0 0 0 3px rgba(233,166,83,.16)}
+ .f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--key);box-shadow:0 0 0 3px rgba(156,192,234,.16)}
  .bi{display:grid;grid-template-columns:1fr 1fr;gap:10px}
  @media (max-width:700px){.bi{grid-template-columns:1fr}}
  .bi .tagl{font:700 .62rem var(--f-ui);letter-spacing:.14em;color:var(--key);margin-bottom:4px;display:block}
- .bi [lang=fa]{direction:rtl;font-family:"Vazirmatn",sans-serif}
+ .bi [lang=fa]{direction:rtl;font-family:"Dana",sans-serif}
  .img-f{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
  .img-f .thumb{width:72px;height:72px;border-radius:8px;border:1px solid var(--line);background:var(--bg-3) center/cover no-repeat;flex:none;display:grid;place-items:center;color:var(--mute);font-size:.7rem;overflow:hidden}
  .img-f .thumb img{width:100%;height:100%;object-fit:cover}
@@ -284,7 +282,7 @@
     else if (arrPath === 'tools.items.*.faq' || arrPath === 'tools.store.faq') o = { q: { en: '', fa: '' }, a: { en: '', fa: '' } };
     else if (arrPath === 'tools.store.steps') o = { title: { en: '', fa: '' }, text: { en: '', fa: '' } };
     else if (arrPath === 'about.timeline') o = { year: String(new Date().getFullYear()), title: { en: '', fa: '' }, text: { en: '', fa: '' } };
-    else if (arrPath === 'about.software') o = { id: 'x' + (arr.length + 1), name: 'New tool', mono: 'Nt', color: '#e9a653', group: 'edit' };
+    else if (arrPath === 'about.software') o = { id: 'x' + (arr.length + 1), name: 'New tool', mono: 'Nt', color: '#9cc0ea', group: 'edit' };
     else if (arrPath === 'work.categories') o = { id: 'new-category', label: { en: 'New category', fa: 'دستهٔ جدید' } };
     else if (arr.length) o = blank(arr[arr.length - 1]); else o = { en: '', fa: '' };
     return o;

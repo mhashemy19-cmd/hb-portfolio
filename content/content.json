@@ -1,15 +1,15 @@
 {
  "version": 1,
  "site": {
-  "brand": "Mohammad Hashemi",
+  "brand": "HB Studio",
   "studio": "HB Studio",
   "title": {
-   "en": "Mohammad Hashemi — Film, jewelry and motion",
-   "fa": "محمد هاشمی — فیلم، جواهر و موشن"
+   "en": "HB Studio — Film, content and motion",
+   "fa": "اچ‌بی استودیو — فیلم، محتوا و موشن"
   },
   "description": {
-   "en": "Mohammad Hashemi and HB Studio: commercial films, gold and jewelry, real estate, podcasts, motion graphics and AI films. Based in Mashhad, working worldwide.",
-   "fa": "محمد هاشمی و اچ‌بی استودیو: فیلم تبلیغاتی، طلا و جواهر، املاک، پادکست، موشن گرافیک و فیلم هوش مصنوعی. مستقر در مشهد، فعال در سراسر جهان."
+   "en": "HB Studio: commercial films, events, gold and jewelry, medical, personal branding, Instagram content, editing and motion. Based in Mashhad, working worldwide.",
+   "fa": "اچ‌بی استودیو: فیلم تبلیغاتی، نمایشگاه و همایش، طلا و جواهر، پزشکی، پرسنال برندینگ، تولید محتوای اینستاگرام، تدوین و موشن. مستقر در مشهد، فعال در سراسر جهان."
   }
  },
  "ui": {
@@ -378,8 +378,8 @@
    "fa": "در حال ساخت استودیو…"
   },
   "studio.hall": {
-   "en": "Main hall",
-   "fa": "سالن اصلی"
+   "en": "Courtyard",
+   "fa": "حیاط"
   },
   "studio.nogl": {
    "en": "Your browser cannot run the 3D walk, so here is the list view.",
@@ -676,6 +676,10 @@
   "store.demoNote": {
    "en": "Motion-graphic concept demo",
    "fa": "دموی انیمیشنی از ایدهٔ ابزار"
+  },
+  "space.hint": {
+   "en": "Drag to look around. Pull a frame to move it. Select it to open.",
+   "fa": "برای چرخش بکشید. هر قاب را بگیرید و جابه‌جا کنید. برای باز شدن روی آن بزنید."
   }
  },
  "contact": {
@@ -695,18 +699,18 @@
  "home": {
   "hero": {
    "kicker": {
-    "en": "Film · Jewelry · Motion",
-    "fa": "فیلم · جواهر · موشن"
+    "en": "Film · Content · Motion",
+    "fa": "فیلم · محتوا · موشن"
    },
    "title": {
     "en": "Films that make gold look like gold.",
     "fa": "فیلم‌هایی که طلا را طلا نشان می‌دهند."
    },
    "sub": {
-    "en": "I am Mohammad Hashemi. For twelve years I have made commercial films, product and jewelry content, real estate tours, podcasts and motion for brands. HB Studio is the seven-person team behind it.",
-    "fa": "من محمد هاشمی هستم. دوازده سال است برای برندها فیلم تبلیغاتی، محتوای محصول و جواهر، تور املاک، پادکست و موشن می‌سازم. اچ‌بی استودیو تیم هفت‌نفره‌ای است که پشت این کارهاست."
+    "en": "HB Studio makes films and content for brands: idea, shooting, editing and publishing, with twelve years of experience.",
+    "fa": "اچ‌بی استودیو برای برندها فیلم و محتوا می‌سازد؛ از ایده و تصویربرداری تا تدوین و انتشار، با دوازده سال تجربه."
    },
-   "image": "content/media/portrait-1.jpg",
+   "image": "assets/img/camera.jpg",
    "cta1": {
     "en": "See the work",
     "fa": "دیدن نمونه‌کارها"
@@ -732,7 +736,7 @@
     }
    },
    {
-    "value": "6",
+    "value": "8",
     "label": {
      "en": "Specialities",
      "fa": "تخصص"
@@ -741,14 +745,14 @@
   ],
   "reel": {
    "title": {
-    "en": "Showreel",
-    "fa": "شوریل"
+    "en": "Behind the scenes",
+    "fa": "پشت صحنه"
    },
    "sub": {
-    "en": "Twelve years in ninety seconds. The reel is loading soon: add reel.mp4 and a poster from the admin panel.",
-    "fa": "دوازده سال در نود ثانیه. شوریل به‌زودی اضافه می‌شود: از پنل مدیریت reel.mp4 و پوستر را اضافه کنید."
+    "en": "Light, set and camera, before the final frame exists.",
+    "fa": "نور، صحنه و دوربین؛ پیش از آنکه تصویر نهایی ساخته شود."
    },
-   "poster": "content/media/onset.jpg",
+   "poster": "",
    "video": ""
   },
   "featured": {
@@ -778,12 +782,12 @@
    "items": [
     {
      "title": {
-      "en": "Commercial film",
-      "fa": "فیلم تبلیغاتی"
+      "en": "Exhibitions and conferences",
+      "fa": "نمایشگاه و همایش"
      },
      "text": {
-      "en": "Brand and product films, shot and lit with intent.",
-      "fa": "فیلم برند و محصول، با نور و کادر حساب‌شده."
+      "en": "Full event coverage, interviews and an aftermovie.",
+      "fa": "پوشش کامل رویداد، مصاحبه و فیلم افترمووی."
      }
     },
     {
@@ -792,26 +796,76 @@
       "fa": "طلا و جواهر"
      },
      "text": {
-      "en": "Macro, reflections and metal that holds up under any grade.",
-      "fa": "ماکرو، بازتاب و فلزی که زیر هر رنگ‌بندی دوام می‌آورد."
+      "en": "Macro, reflections and true metal colour.",
+      "fa": "ماکرو، بازتاب و رنگ واقعی فلز."
      }
     },
     {
      "title": {
-      "en": "Motion and AI films",
-      "fa": "موشن و فیلم هوش مصنوعی"
+      "en": "Shops and brands",
+      "fa": "فروشگاه و برند"
      },
      "text": {
-      "en": "After Effects craft and generative film, directed with discipline.",
-      "fa": "هنر افترافکتس و فیلم مولد، با کارگردانی منضبط."
+      "en": "Product films, campaigns and everyday reels.",
+      "fa": "فیلم محصول، کمپین و ریلز روزمره."
+     }
+    },
+    {
+     "title": {
+      "en": "Medical and clinics",
+      "fa": "پزشکی و کلینیک"
+     },
+     "text": {
+      "en": "Clear, trustworthy content for doctors and clinics.",
+      "fa": "محتوای روشن و قابل اعتماد برای پزشک و کلینیک."
+     }
+    },
+    {
+     "title": {
+      "en": "Personal branding",
+      "fa": "پرسنال برندینگ"
+     },
+     "text": {
+      "en": "Your face, your voice, a consistent image.",
+      "fa": "چهره و صدای شما، با تصویری یکدست."
+     }
+    },
+    {
+     "title": {
+      "en": "Commercial films",
+      "fa": "فیلم و تیزر تبلیغاتی"
+     },
+     "text": {
+      "en": "From idea and script to shoot and final cut.",
+      "fa": "از ایده و سناریو تا تصویربرداری و نسخهٔ نهایی."
+     }
+    },
+    {
+     "title": {
+      "en": "Editing, motion and AI",
+      "fa": "تدوین، موشن و هوش مصنوعی"
+     },
+     "text": {
+      "en": "Edit, colour, sound, motion graphics and AI film.",
+      "fa": "تدوین، رنگ، صدا، موشن گرافیک و فیلم هوش مصنوعی."
+     }
+    },
+    {
+     "title": {
+      "en": "Instagram, start to finish",
+      "fa": "اینستاگرام، صفر تا صد"
+     },
+     "text": {
+      "en": "Strategy, scripts, shooting, editing and publishing.",
+      "fa": "استراتژی، سناریو، تصویربرداری، تدوین و انتشار."
      }
     }
    ]
   },
   "cta": {
    "title": {
-    "en": "Have a brand that deserves better light?",
-    "fa": "برندی دارید که نور بهتری می‌خواهد؟"
+    "en": "Ready to record?",
+    "fa": "آماده‌ای ضبط کنیم؟"
    },
    "sub": {
     "en": "Tell me about it. I reply on WhatsApp and Telegram, usually within the day.",
@@ -827,6 +881,26 @@
     "en": "Premiere and After Effects panels, ready to use. Lifetime license at launch prices.",
     "fa": "پنل‌های پریمیر و افترافکتس، آمادهٔ استفاده. لایسنس دائمی، با قیمت معرفی."
    }
+  },
+  "inside": {
+   "title": {
+    "en": "Inside the lens",
+    "fa": "داخل لنز"
+   },
+   "sub": {
+    "en": "Keep scrolling to travel through the work. Select any piece to open it.",
+    "fa": "اسکرول کنید و از میان کارها رد شوید. روی هر کار بزنید تا باز شود."
+   }
+  },
+  "studio": {
+   "title": {
+    "en": "Walk through the studio",
+    "fa": "در استودیو قدم بزنید"
+   },
+   "sub": {
+    "en": "A Persian courtyard at dusk, with one chamber for every project.",
+    "fa": "یک حیاط ایرانی در غروب، با یک حجره برای هر پروژه."
+   }
   }
  },
  "work": {
@@ -835,8 +909,8 @@
    "fa": "نمونه‌کارها"
   },
   "sub": {
-   "en": "Every project is a room in the studio. Filter by kind of work.",
-   "fa": "هر پروژه یک اتاق در استودیوست. بر اساس نوع کار فیلتر کنید."
+   "en": "Drag the space to look around, move any piece, and select it to play.",
+   "fa": "فضا را بکشید تا بچرخد، هر کار را جابه‌جا کنید و روی آن بزنید تا پخش شود."
   },
   "categories": [
    {
@@ -908,7 +982,7 @@
     "en": "Part of my own Instagram programme for brand owners. Every slide is built on the same viewfinder frame so the series reads as one object: a calm cream stage, one gold accent, and big Persian type that survives a phone screen.",
     "fa": "بخشی از برنامهٔ اینستاگرام خودم برای صاحبان برند. همهٔ اسلایدها روی یک قاب ویفایندر ساخته شده‌اند تا سری مثل یک مجموعهٔ واحد دیده شود: زمینهٔ آرام کرم، یک رنگ طلایی و تایپ درشت فارسی که روی صفحهٔ موبایل هم می‌خواند."
    },
-   "cover": "content/media/series-01.jpg",
+   "cover": "content/media/series-05.jpg",
    "images": [
     "content/media/series-01.jpg",
     "content/media/series-05.jpg"
@@ -1003,7 +1077,7 @@
     "en": "Most of my commercial work starts like this: one camera, a fluid head, a small crew and a clear brief. This room is for shoot-day stills; swap in your own gallery from the admin panel.",
     "fa": "بیشتر کارهای تبلیغاتی من این‌طور شروع می‌شود: یک دوربین، یک هد روان، گروه کوچک و یک بریف روشن. این اتاق برای عکس‌های روز فیلم‌برداری است؛ از پنل مدیریت گالری خودتان را جایگزین کنید."
    },
-   "cover": "content/media/onset.jpg",
+   "cover": "assets/img/camera.jpg",
    "images": [
     "content/media/onset.jpg"
    ],
@@ -1238,8 +1312,8 @@
    "fa": "قدم بزن در استودیو"
   },
   "sub": {
-   "en": "A film studio built from my projects. Every room is one project; the walls hold its images, and a plaque tells the story.",
-   "fa": "استودیوی فیلمی که از پروژه‌هایم ساخته شده. هر اتاق یک پروژه است؛ دیوارها تصاویرش را دارند و یک پلاک داستانش را می‌گوید."
+   "en": "A Persian courtyard at dusk. Each chamber holds one project, and my tools stand in the great iwan at the end of the water.",
+   "fa": "یک حیاط ایرانی در غروب. هر حجره یک پروژه است و ابزارهایم در ایوان بزرگ، انتهای حوض، ایستاده‌اند."
   }
  },
  "tools": {
@@ -2140,10 +2214,10 @@
    "en": "The fastest way to reach me is WhatsApp or Telegram.",
    "fa": "سریع‌ترین راه ارتباط با من واتساپ یا تلگرام است."
   },
-  "image": "content/media/portrait-3.jpg",
+  "image": "assets/img/camera.jpg",
   "imageAlt": {
-   "en": "Mohammad Hashemi outdoors",
-   "fa": "محمد هاشمی در فضای باز"
+   "en": "HB Studio cinema camera",
+   "fa": "دوربین سینمایی اچ‌بی استودیو"
   }
  },
  "services": {

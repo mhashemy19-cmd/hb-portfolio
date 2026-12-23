@@ -7,8 +7,10 @@ https://mhashemy19-cmd.github.io/hb-portfolio/ (branch `main`, root).
 - Pages: index, work, project (?id=…), studio (3D walk), tools, about, contact, services, 404
 - assets/css/site.css — all styles (dark cinematic tokens on :root)
 - assets/js/site.js — shared runtime: EN/FA i18n + RTL, header/footer/FAB injection, contact panel, quote form (WhatsApp/Telegram), lightbox, page renderers from content.json
-- assets/js/home3d.js — 3D cinema camera hero (three@0.160.0 via importmap from jsdelivr)
-- assets/js/studio.js — first-person studio walk; one room per project
+- assets/js/scene/film.js — home page: one sticky canvas, scroll drives the camera through 7 shots (.shot sections in index.html). camera.js = the 3D camera model, items.js = work frames, set.js = virtual behind-the-scenes set shown on the monitor until home.reel.video is filled
+- assets/js/scene/space.js — draggable 3D space on work.html
+- Theme: navy #141E30/#35577D. Headings Yekan Bakh; body Dana (file still missing, see @font-face in site.css)
+- assets/js/studio.js — first-person walk through a Persian courtyard (one shared arch profile ARCH, module M, pool, 4+4 chambers = projects, iwan = products on sale). Adaptive quality; Reflector + bloom on desktop only
 - content/content.json — ALL editable content (text EN/FA, projects, tools, timeline, contact)
 - content/admin.json — SHA-256 hashes of admin username/password (first gate only)
 - content/media/ — images
