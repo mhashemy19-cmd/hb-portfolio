@@ -15,6 +15,8 @@ https://mhashemy19-cmd.github.io/hb-portfolio/ (branch `main`, root).
 - content/admin.json — SHA-256 hashes of admin username/password (first gate only)
 - content/media/ — images
 - admin/index.html — content editor; saves via GitHub REST API with a fine-grained token (Contents: read & write on this repo)
+- assets/js/preview.js — live preview beside the editor: same-origin iframe; site.js reads the unsaved draft from parent.__hbDraft(). Pages with 3D reload when works/tools change, others update in place
+- assets/js/translate.js — admin fa/en auto-translation (MyMemory, free, no key). The side typed first is the source; hand-corrected text is never overwritten automatically
 - _dev/make_content.py, _dev/build_pages.py — generators used to create content.json and the HTML pages (paths inside may point to /home/claude/hb-site/v3 — adjust to repo root)
 
 ## Run locally

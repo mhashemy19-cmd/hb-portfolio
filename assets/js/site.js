@@ -34,7 +34,7 @@
   var T = HB.t = function (path) { return L(get(path)); };
   var UI = HB.ui = function (key) { var u = HB.content && HB.content.ui && HB.content.ui[key]; return u ? L(u) : (FALLBACK_UI[key] || key); };
   var FALLBACK_UI = { 'cta.quote': 'Get a quote', 'cta.copy': 'Copy', 'toast.copied': 'Copied', 'cta.close': 'Close' };
-  var img = HB.img = function (p) { if (!p) return ''; if (/^(https?:|data:|blob:)/.test(p)) return p; return ROOT + String(p).replace(/^\//, ''); };
+  var img = HB.img = function (p) { if (!p) return ''; if (HB.media && HB.media[p]) return HB.media[p]; if (/^(https?:|data:|blob:)/.test(p)) return p; return ROOT + String(p).replace(/^\//, ''); };
   var page = HB.pageUrl = function (name) { return ROOT + name; };
   var contact = function () { return (HB.content && HB.content.contact) || { email: 'Mhashemy54@yahoo.com', phone: '09211359942', phoneIntl: '+989211359942', whatsapp: 'https://wa.me/989211359942', telegram: 'https://t.me/+989211359942', telegramUser: 'https://t.me/hashemibros', instagram: 'https://instagram.com/hashemibros', instagramHandle: '@hashemibros' }; };
   HB.contact = contact;
@@ -851,6 +851,9 @@
     // seo: keep canonical lang-neutral
   }
   HB.renderAll = renderAll;
+  /* admin live preview: a same-origin parent page may hand over its unsaved draft */
+  function draft() { try { return window.parent !== window && window.parent.__hbDraft ? window.parent.__hbDraft() : null; } catch (e) { return null; } }
+  HB.preview = function (content, media) { HB.content = content; HB.media = media; renderAll(); $$('.rv').forEach(function (e) { e.classList.add('in'); }); };
 
   function intro() {
     if (reduce || !window.gsap) return;
@@ -863,7 +866,8 @@
 
   function boot() {
     HB.lang = readLang(); applyLangAttrs();
-    fetch(ROOT + 'content/content.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (c) {
+    var d = draft(); if (d) HB.media = d.media;
+    (d ? Promise.resolve(d.content) : fetch(ROOT + 'content/content.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })).then(function (c) {
       HB.content = c; renderAll(); intro(); document.dispatchEvent(new CustomEvent('hb:ready'));
     }).catch(function (err) {
       HB.failed = true; HB.content = null;
